@@ -1,0 +1,363 @@
+[
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+    ],
+    "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#f7faf9",
+              "contrastRatio": 4.17,
+              "fontSize": "11.3pt (15px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<main _ngcontent-ng-c2211002293=\"\" class=\"content-container\">",
+                "target": [
+                  "main"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.17 (foreground color: #6b7c79, background color: #f7faf9, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p _ngcontent-ng-c3163625445=\"\">Resumen general de la operación de Colegio San Francisco Javier de Huechuraba</p>",
+        "target": [
+          ".dashboard-header > div:nth-child(1) > p"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.17 (foreground color: #6b7c79, background color: #f7faf9, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#f7faf9",
+              "contrastRatio": 4.17,
+              "fontSize": "9.0pt (12px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<main _ngcontent-ng-c2211002293=\"\" class=\"content-container\">",
+                "target": [
+                  "main"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.17 (foreground color: #6b7c79, background color: #f7faf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\">Última actualización: 19:45:42</span>",
+        "target": [
+          ".dashboard-date > div > span"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.17 (foreground color: #6b7c79, background color: #f7faf9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "9.8pt (13px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<section _ngcontent-ng-c3163625445=\"\" aria-labelledby=\"records-title\" class=\"records-section\">",
+                "target": [
+                  ".records-section"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p _ngcontent-ng-c3163625445=\"\">Acceso rápido a la información principal</p>",
+        "target": [
+          ".records-heading > p"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Estudiantes\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Estudiantes\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Estudiantes</span>",
+        "target": [
+          "div[title=\"Ver Estudiantes\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Furgones\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Furgones\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Furgones</span>",
+        "target": [
+          "div[title=\"Ver Furgones\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Rutas\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Rutas\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Rutas</span>",
+        "target": [
+          "div[title=\"Ver Rutas\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Conductores\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Conductores\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Conductores</span>",
+        "target": [
+          "div[title=\"Ver Conductores\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Apoderados\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Apoderados\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Apoderados</span>",
+        "target": [
+          "div[title=\"Ver Apoderados\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "10.5pt (14px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<div _ngcontent-ng-c3163625445=\"\" class=\"stat-card glass-panel clickable\" title=\"Ver Delegados\" tabindex=\"0\">",
+                "target": [
+                  "div[title=\"Ver Delegados\"]"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<span _ngcontent-ng-c3163625445=\"\" class=\"stat-title\">Delegados</span>",
+        "target": [
+          "div[title=\"Ver Delegados\"] > .stat-info > .stat-title"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "any": [
+          {
+            "id": "color-contrast",
+            "data": {
+              "fgColor": "#6b7c79",
+              "bgColor": "#ffffff",
+              "contrastRatio": 4.38,
+              "fontSize": "9.8pt (13px)",
+              "fontWeight": "normal",
+              "messageKey": null,
+              "expectedContrastRatio": "4.5:1"
+            },
+            "relatedNodes": [
+              {
+                "html": "<section _ngcontent-ng-c3163625445=\"\" aria-labelledby=\"operation-title\" class=\"operation-section\">",
+                "target": [
+                  ".operation-section"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<p _ngcontent-ng-c3163625445=\"\">Estado actual del transporte escolar en este colegio</p>",
+        "target": [
+          ".operation-heading > div > p"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.38 (foreground color: #6b7c79, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  }
+]

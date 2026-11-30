@@ -1,0 +1,7 @@
+Ruta: Ida Sede Central - Luis (id 1)
+Posiciones distintas recibidas por el servidor: 6
+Distancia recorrida según esas posiciones: 987 m
+Primera posición: ['12:35:35', -33.3760779, -70.6660412]
+Última posición: ['12:36:53', -33.380186, -70.6733]
+Criterio: al menos 5 posiciones distintas y 100 m recorridos.
+RESULTADO: APROBADA
